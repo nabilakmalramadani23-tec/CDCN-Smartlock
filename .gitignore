@@ -1,0 +1,12 @@
+# Hanya berkas publik yang boleh ditambahkan secara otomatis.
+/*
+!/.gitignore
+!/README.md
+!/CDCNs.py
+!/evaluasi.py
+!/inferensi.py
+!/test_evaluasi.py
+!/skor_awal.csv
+!/JALANKAN.bat
+!/UJI_MODEL.bat
+!/requirements.txt
